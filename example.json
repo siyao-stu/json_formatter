@@ -1,0 +1,1 @@
+{"name":"张三","age":25,"is_student":false,"hobbies":["篮球","音乐","阅读"],"address":{"city":"北京","street":"朝阳区","zipcode":"100000"},"scores":[85,92,78,96],"profile":{"email":"zhangsan@example.com","phone":"13800138000"}}
